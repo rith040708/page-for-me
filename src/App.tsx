@@ -17,6 +17,7 @@ import carlsverg from "../public/canvas carlsverg.png";
 import canon from "../public/canvas canon.png";
 import motorola from "../public/canvas motorola.png";
 import girlplaycomputer from "../public/girl play computer.jpeg";
+import phone from "../public/phone .png";
 
 
 
@@ -248,7 +249,7 @@ function App() {
       </section>
 
       <section className="py-10 text-center">
-        <img src="public/phone .png" className="mx-auto" />
+        <img src={phone} className="mx-auto" />
         <p className="text-center">
           Ut wisi emin ad miniim veniam, quis nostrud exerci tation ullamcorper{" "}
           <br /> suscipit lobortis nisl ut aliquip ex ea commodo consequat. duis
